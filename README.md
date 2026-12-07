@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/lumantir/.github/main/assets/olho.gif" width="88" alt="Lumantir"></p>
+
 <h1 align="center">Probum</h1>
 <p align="center"><b>A verifiable receipt for every AI answer used in a decision.</b><br>Signed on your machine, chained, checkable by anyone. By Lumantir.</p>
 

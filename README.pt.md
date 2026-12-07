@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/lumantir/.github/main/assets/olho.gif" width="88" alt="Lumantir"></p>
+
 <h1 align="center">Probum</h1>
 <p align="center"><b>Um recibo verificável para cada resposta de IA usada numa decisão.</b><br>Assinado na sua máquina, encadeado e conferível por qualquer pessoa. Da Lumantir.</p>
 
