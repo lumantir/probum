@@ -1,0 +1,41 @@
+{
+  "seed_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+  "prompt": "Can the supplier raise prices twice in the same year?",
+  "output": "No. Clause 7 allows one adjustment every 12 months.",
+  "document": "Clause 7. Price adjustment at most once every 12 months.",
+  "receipt": {
+    "format": "probum/0.1",
+    "seq": 0,
+    "prev": null,
+    "issued_at": "2026-12-07T12:00:00Z",
+    "model": {
+      "provider": "example",
+      "name": "example-model",
+      "version": "example-model-2026-11"
+    },
+    "prompt": {
+      "sha256": "5c30477783e1969d130299c663c46defa798afbda1ed08c308d2a17f3c3b7155"
+    },
+    "documents": [
+      {
+        "label": "contract.txt",
+        "sha256": "dfeefcfece5bda23bf8f0b55aa745b3869114ca56492746e02b36f3014915b84"
+      }
+    ],
+    "output": {
+      "sha256": "a17f5e9bad12b60b99da32ccb70d99c295e521f9179ccea550fb55240b0931a8"
+    },
+    "approved_by": "procurement.lead@example.org",
+    "policy": {
+      "id": "procurement-ai-use-v2"
+    },
+    "signer": {
+      "alg": "ed25519",
+      "key": "A6EHv_POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg",
+      "key_id": "ed25519:56475aa75463474c0285df5dbf2bcab7"
+    },
+    "sig": "CpY5y21H0E2b9Eb40DX3U-fE_MW453jJpjgYK5MyxE6FzTeybCiS7osO0LVj5WigtJXsmyQqpY4xo21SMkbyBg"
+  },
+  "canonical": "{\"approved_by\":\"procurement.lead@example.org\",\"documents\":[{\"label\":\"contract.txt\",\"sha256\":\"dfeefcfece5bda23bf8f0b55aa745b3869114ca56492746e02b36f3014915b84\"}],\"format\":\"probum/0.1\",\"issued_at\":\"2026-12-07T12:00:00Z\",\"model\":{\"name\":\"example-model\",\"provider\":\"example\",\"version\":\"example-model-2026-11\"},\"output\":{\"sha256\":\"a17f5e9bad12b60b99da32ccb70d99c295e521f9179ccea550fb55240b0931a8\"},\"policy\":{\"id\":\"procurement-ai-use-v2\"},\"prev\":null,\"prompt\":{\"sha256\":\"5c30477783e1969d130299c663c46defa798afbda1ed08c308d2a17f3c3b7155\"},\"seq\":0,\"sig\":\"CpY5y21H0E2b9Eb40DX3U-fE_MW453jJpjgYK5MyxE6FzTeybCiS7osO0LVj5WigtJXsmyQqpY4xo21SMkbyBg\",\"signer\":{\"alg\":\"ed25519\",\"key\":\"A6EHv_POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg\",\"key_id\":\"ed25519:56475aa75463474c0285df5dbf2bcab7\"}}",
+  "receipt_id": "679a2078f7dd4635a162e80f517d1939552a1656b1552bfb331bdd47f00e57a6"
+}
